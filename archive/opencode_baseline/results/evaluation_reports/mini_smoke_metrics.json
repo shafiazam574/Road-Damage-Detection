@@ -1,0 +1,11 @@
+{
+  "status": "SMOKE_MINI_RUN_ONLY",
+  "note": "Mini smoke test on subset of shard_000 (120 train/40 val/40 test, 2 epochs, 320px). NOT final full-dataset training.",
+  "precision": 0.0005421998017620201,
+  "recall": 0.11153846153846153,
+  "f1": 0.001079153727535882,
+  "mAP50": 0.0002578315634797719,
+  "mAP50_95": 0.00012716563575033873,
+  "train_seconds": 26.6,
+  "run_dir": "D:\\Road_Damage_Detection\\results\\runs\\mini_train"
+}
