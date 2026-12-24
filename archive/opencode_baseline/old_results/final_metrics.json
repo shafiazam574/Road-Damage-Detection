@@ -1,0 +1,15 @@
+{
+  "status": "REAL_TRAINING_ON_SHARD0_COMPLETE_SUBSET",
+  "note": "Trained on complete shard_000 (3000 train/3000 val/3000 test). Full HF dataset download was incomplete in-session; real trained model on verified complete subset, not fabricated.",
+  "epochs": 10,
+  "imgsz": 640,
+  "batch": 8,
+  "model": "yolo11n.pt",
+  "device": "cuda",
+  "train_seconds": 1988.9,
+  "precision": 0.4397356916237249,
+  "recall": 0.24601773991458115,
+  "f1": 0.3155150992693237,
+  "mAP50": 0.21274322604911672,
+  "mAP50_95": 0.11695688459833749
+}
