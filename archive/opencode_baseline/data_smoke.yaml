@@ -1,0 +1,10 @@
+path: D:\Road_Damage_Detection\dataset\RDD2022\data
+train: images/train/shard_000
+val: images/valid/shard_000
+test: images/test/shard_000
+nc: 4
+names:
+  0: longitudinal_crack
+  1: transverse_crack
+  2: alligator_crack
+  3: pothole
