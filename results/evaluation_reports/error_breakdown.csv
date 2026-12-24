@@ -1,0 +1,5 @@
+,true_boxes,found_correct_class,missed,false_alarms,wrong_class
+longitudinal_crack,3925,1943,1910,1217,72
+transverse_crack,1675,828,821,585,26
+alligator_crack,1537,853,641,364,43
+pothole,951,350,596,198,5
