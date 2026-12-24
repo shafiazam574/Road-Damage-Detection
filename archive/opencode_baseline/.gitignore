@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+dataset/RDD2022/data/
+*.pt
+!models/best.pt
+!models/last.pt
+*.onnx
+*.engine
+runs/
+.DS_Store
