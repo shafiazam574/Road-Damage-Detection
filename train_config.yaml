@@ -1,0 +1,14 @@
+# Shared by scripts/train.py and notebooks/02_YOLO_Model_Training.ipynb
+name: yolo11s_rdd2022_corrected
+model: yolo11s.pt      # COCO-pretrained; yolo11n.pt is about 1.7x faster to train
+imgsz: 640
+batch: 16              # about 4.2 GB VRAM; use 8 if the GPU runs out of memory
+epochs: 20
+patience: 8
+workers: 2             # each worker is a separate Windows process using RAM
+optimizer: auto
+cos_lr: true
+close_mosaic: 5
+amp: true
+seed: 42
+deterministic: true
