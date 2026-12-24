@@ -1,0 +1,18 @@
+[NbConvertApp] Converting notebook D:\Road_Damage_Detection\notebooks\01_Dataset_Exploration_and_Preprocessing.ipynb to notebook
+D:\Road_Damage_Detection\.venv\Lib\site-packages\zmq\_future.py:718: RuntimeWarning: Proactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.
+  self._get_loop()
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[NbConvertApp] Writing 4726357 bytes to D:\Road_Damage_Detection\notebooks\01_Dataset_Exploration_and_Preprocessing.ipynb
+== 01_Dataset_Exploration_and_Preprocessing: OK (196 s)
+[NbConvertApp] Converting notebook D:\Road_Damage_Detection\notebooks\02_YOLO_Model_Training.ipynb to notebook
+D:\Road_Damage_Detection\.venv\Lib\site-packages\zmq\_future.py:718: RuntimeWarning: Proactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.
+  self._get_loop()
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[NbConvertApp] Writing 224743 bytes to D:\Road_Damage_Detection\notebooks\02_YOLO_Model_Training.ipynb
+== 02_YOLO_Model_Training: OK (11 s)
+[NbConvertApp] Converting notebook D:\Road_Damage_Detection\notebooks\03_Model_Evaluation_and_Prediction.ipynb to notebook
+D:\Road_Damage_Detection\.venv\Lib\site-packages\zmq\_future.py:718: RuntimeWarning: Proactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.
+  self._get_loop()
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[NbConvertApp] Writing 6910464 bytes to D:\Road_Damage_Detection\notebooks\03_Model_Evaluation_and_Prediction.ipynb
+== 03_Model_Evaluation_and_Prediction: OK (275 s)
