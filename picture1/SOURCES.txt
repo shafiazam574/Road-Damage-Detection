@@ -1,0 +1,3 @@
+Photos 01-10: UAV-PDD2023 (roads near Tianjin, China), H. Yan and J. Zhang, 2023. Licence: CC BY 4.0. doi:10.5281/zenodo.8429208
+  Downloaded from https://huggingface.co/datasets/ashmeera/uav-pdd2023-yolo (copies in this set are rotated or flipped; photos not changed further).
+Photos 11-15: https://huggingface.co/datasets/tuklu/potholes_garbage (uploader lists MIT; original photographers and countries are not given). For demo use only.
