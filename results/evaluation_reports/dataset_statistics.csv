@@ -1,0 +1,4 @@
+split,images,labels,empty_labels,total_boxes,class_0,class_1,class_2,class_3
+train,26869,26869,10138,38741,18201,8386,7526,4628
+valid,5758,5758,2265,8177,3890,1769,1553,965
+test,5758,5758,2215,8088,3925,1675,1537,951
