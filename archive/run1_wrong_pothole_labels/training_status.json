@@ -1,0 +1,23 @@
+{
+  "status": "completed",
+  "run": "yolo11s_rdd2022_full",
+  "model": "yolo11s.pt",
+  "epochs_completed": 20,
+  "best_epoch": 20,
+  "training_hours": 2.15,
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "config": {
+    "imgsz": 640,
+    "batch": 16,
+    "epochs": 20,
+    "patience": 8,
+    "workers": 2,
+    "optimizer": "auto",
+    "cos_lr": true,
+    "close_mosaic": 5,
+    "amp": true,
+    "seed": 42,
+    "deterministic": true
+  },
+  "wall_clock_hours_including_pauses": 4.01
+}
