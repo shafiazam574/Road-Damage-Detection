@@ -1,0 +1,17 @@
+# Environment and dataset: too large for GitHub (see README for how to get them)
+.venv/
+venv/
+dataset/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+# Downloaded automatically by Ultralytics
+/yolo11s.pt
+# Old quick-test runs and packaged copies
+results/runs/mini_*/
+results/runs/shard0_*/
+results/runs/smoke_real/
+results/runs/app_ui_check/
+/Road_Damage_Detection_Submission.zip
+~$*
+.DS_Store
