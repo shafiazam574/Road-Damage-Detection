@@ -1,0 +1,55 @@
+{
+  "missing_labels": {
+    "count": 0,
+    "examples": []
+  },
+  "orphan_labels": {
+    "count": 0,
+    "examples": []
+  },
+  "corrupted_images": {
+    "count": 0,
+    "examples": []
+  },
+  "invalid_class_ids": {
+    "count": 0,
+    "examples": []
+  },
+  "invalid_boxes": {
+    "count": 0,
+    "examples": []
+  },
+  "empty_labels": {
+    "count": 14618,
+    "examples": [
+      "train\\shard_000\\China_Drone_000025.jpg",
+      "train\\shard_000\\China_Drone_000028.jpg",
+      "train\\shard_000\\China_Drone_000029.jpg",
+      "train\\shard_000\\China_Drone_000037.jpg",
+      "train\\shard_000\\China_Drone_000041.jpg",
+      "train\\shard_000\\China_Drone_000042.jpg",
+      "train\\shard_000\\China_Drone_000044.jpg",
+      "train\\shard_000\\China_Drone_000045.jpg",
+      "train\\shard_000\\China_Drone_000049.jpg",
+      "train\\shard_000\\China_Drone_000056.jpg",
+      "train\\shard_000\\China_Drone_000065.jpg",
+      "train\\shard_000\\China_Drone_000067.jpg",
+      "train\\shard_000\\China_Drone_000071.jpg",
+      "train\\shard_000\\China_Drone_000073.jpg",
+      "train\\shard_000\\China_Drone_000080.jpg",
+      "train\\shard_000\\China_Drone_000087.jpg",
+      "train\\shard_000\\China_Drone_000091.jpg",
+      "train\\shard_000\\China_Drone_000104.jpg",
+      "train\\shard_000\\China_Drone_000115.jpg",
+      "train\\shard_000\\China_Drone_000122.jpg"
+    ]
+  },
+  "duplicate_images": {
+    "count": 1,
+    "examples": [
+      "train\\shard_008\\United_States_001623.jpg == train\\shard_008\\United_States_003917.jpg"
+    ]
+  },
+  "duplicates_across_splits": 0,
+  "total_images": 38385
+}
