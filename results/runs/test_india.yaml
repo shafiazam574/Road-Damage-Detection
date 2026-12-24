@@ -1,0 +1,10 @@
+names:
+  0: longitudinal_crack
+  1: transverse_crack
+  2: alligator_crack
+  3: pothole
+nc: 4
+path: D:\Road_Damage_Detection\dataset\RDD2022\data
+test: D:\Road_Damage_Detection\results\runs\test_india.txt
+train: images/train
+val: images/valid
